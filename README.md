@@ -33,4 +33,4 @@ O **Gasto na Foto** é uma aplicação web feita para simplificar o controle fin
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/gasto-na-foto.git](https://github.com/seu-usuario/gasto-na-foto.git)
+   git clone [https://github.com/RobinsonRios/gasto-na-foto.git](https://github.com/RobinsonRios/gasto-na-foto.git)
