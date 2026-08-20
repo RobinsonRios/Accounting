@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; 
+  background-color: #b3acc0; 
+  color: #150550; 
+  max-width: 520px; 
+  margin: 0 auto; 
+  padding: 24px; 
+}
+
+.caixa-total {
+  background-color: #673194; 
+  color: #e9e5e5; 
+  padding: 24px;
+  text-align: center;
+  border-radius: 18px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.topo {
+  color: #050505;
+  text-align: center;
+  margin: 16px;
+}
+.total-gasto {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 12px;
+}
+
+label {
+  background-color: #e7d5f3;
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+  font-weight: bold;
+  border: 4px dashed #4e3c6b;
+  display: block;
+  margin: 16px;
+  cursor: pointer;
+}
+
+input {
+  display: none;
+}
+
+.comprovante {
+  background-color: #ede1f8;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.itens {
+  white-space: pre-line;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #300186;
+}
+
+.total-nota {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed #d6dee9;
+  padding-top: 12px;
+  margin-top: 12px;
+  font-size: 15px;
+  color: #0a012c;
+}
